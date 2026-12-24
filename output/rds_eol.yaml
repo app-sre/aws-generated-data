@@ -402,6 +402,9 @@
   eol: 2024-03-29
   version: 8.0.28
 - engine: aurora-postgresql
+  eol: 2028-04-30
+  version: '18.7'
+- engine: aurora-postgresql
   eol: 2028-02-28
   version: '18.6'
 - engine: aurora-postgresql
@@ -426,6 +429,9 @@
   eol: 2026-11-30
   version: '17.4'
 - engine: aurora-postgresql
+  eol: 2028-04-30
+  version: '17.12'
+- engine: aurora-postgresql
   eol: 2028-02-28
   version: '17.11'
 - engine: aurora-postgresql
@@ -449,6 +455,9 @@
 - engine: aurora-postgresql
   eol: 2025-11-30
   version: '16.2'
+- engine: aurora-postgresql
+  eol: 2028-04-30
+  version: '16.16'
 - engine: aurora-postgresql
   eol: 2028-02-28
   version: '16.15'
@@ -486,10 +495,13 @@
   eol: 2025-09-30
   version: '15.3'
 - engine: aurora-postgresql
+  eol: 2028-02-29
+  version: '15.20'
+- engine: aurora-postgresql
   eol: 2024-11-15
   version: '15.2'
 - engine: aurora-postgresql
-  eol: 2028-02-28
+  eol: 2028-02-29
   version: '15.19'
 - engine: aurora-postgresql
   eol: 2027-12-31
@@ -536,6 +548,9 @@
 - engine: aurora-postgresql
   eol: 2024-11-15
   version: '14.3'
+- engine: aurora-postgresql
+  eol: 2027-02-28
+  version: '14.25'
 - engine: aurora-postgresql
   eol: 2027-02-28
   version: '14.24'
